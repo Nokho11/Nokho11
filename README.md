@@ -68,7 +68,7 @@
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [**SN Store**](https://github.com/Nokho11) | E-commerce project — online sales management, customer relations & digital operations | E-commerce · Digital Ops |
+| [**Apprentissage Supervisé**](https://github.com/Nokho11/Apprentissage_Supervise) | Machine Learning — régression, KNN, arbres de décision, forêts aléatoires & sélection de modèles | Python · scikit-learn · ML  |
 | [**Météo UEMOA – ETL Pipeline**](https://github.com/Nokho11/meteo-uemoa-api) | Full ETL pipeline for 80 UEMOA cities — Open-Meteo extraction, Pandas, PostgreSQL, FastAPI & Plotly/Dash | Python · FastAPI · ETL |
 | [**Oracle – BDD Réparties**](https://github.com/Nokho11/base_de_donnees_reparties-oracle) | Municipal library system distributed across 3 Oracle sites — fragmentation, database links, distributed queries | Oracle · SQL |
 | [**Neo4j – Gestion Universitaire**](https://github.com/Nokho11/neo4j-university-management) | University management system with 25 Cypher exercises — exploration, CRUD & graph algorithms | Neo4j · Cypher |
