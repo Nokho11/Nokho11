@@ -91,8 +91,8 @@
 
 ## Certifications
 
-- 🟡 **Traitement de Données Niveau 1** — FORCE-N / UN-CHK · Aout 2026
-- 🟡 **Cybersécurité** — FORCE-N / Cisco · Juil 2026
+- ✦ Traitement de Données Niveau 1** — FORCE-N / UN-CHK · Aout 2026
+- ✦ Cybersécurité** — FORCE-N / Cisco · Juil 2026
 - ✦ **Parcours d'acculturation à l'entrepreneuriat numérique** — FORCE-N / Mastercard Foundation · Jan 2026
 - ✦ **Entrepreneuriat Numérique** — FORCE-N / UN-CHK · Jan 2026
 - ✦ **Intelligence Artificielle pour Tous** — FORCE-N / UN-CHK · Nov 2025
